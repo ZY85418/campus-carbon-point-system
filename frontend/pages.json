@@ -1,0 +1,85 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "校园低碳生活首页"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/register/register",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		},
+		{
+			"path": "pages/task/task",
+			"style": {
+				"navigationBarTitleText": "任务列表"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		},
+		{
+			"path": "pages/task/add",
+			"style": {
+				"navigationBarTitleText": "添加任务"
+			}
+		},
+		{
+			"path": "pages/rank/rank",
+			"style": {
+				"navigationBarTitleText": "排行榜"
+			}
+		},
+		{
+			"path": "pages/stats/stats",
+			"style": {
+				"navigationBarTitleText": "数据统计"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "校园低碳生活",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+	    "color": "#7A7E83",
+	    "selectedColor": "#667eea",
+	    "borderStyle": "black",
+	    "backgroundColor": "#ffffff",
+	    "list": [
+	      {
+	        "pagePath": "pages/index/index",
+	        "iconPath": "static/tabbar/home.png",
+	        "selectedIconPath": "static/tabbar/home-active.png",
+	        "text": "首页"
+	      },
+	      {
+	        "pagePath": "pages/task/task",
+	        "iconPath": "static/tabbar/task.png",
+	        "selectedIconPath": "static/tabbar/task-active.png",
+	        "text": "任务"
+	      },
+	      {
+	        "pagePath": "pages/profile/profile",
+	        "iconPath": "static/tabbar/profile.png",
+	        "selectedIconPath": "static/tabbar/profile-active.png",
+	        "text": "我的"
+	      }
+	    ]
+	  }
+}
