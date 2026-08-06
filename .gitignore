@@ -16,5 +16,6 @@ frontend/node_modules/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Build output and logs
+*.class
 *.log
